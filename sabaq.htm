@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Glassmorphism Remote</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            /* Orqa fon uchun chiroyli gradient */
+            background: linear-gradient(45deg, #0f0c29, #302b63, #24243e);
+            margin: 0;
+            font-family: sans-serif;
+        }
+
+        /* Shaffof oyna (Glassmorphism) */
+        .box {
+            width: 280px;
+            height: 350px;
+            /* Shaffoflik va xiralashtirish */
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 50px;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+            
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Markazdagi OFF tugmasi */
+        .center-btn {
+            width: 80px;
+            height: 160px;
+            background: rgba(255, 0, 0, 0.6);
+            backdrop-filter: blur(5px);
+            color: white;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 40px;
+            cursor: pointer;
+            font-weight: bold;
+            letter-spacing: 1px;
+            transition: 0.3s;
+            box-shadow: 0 5px 15px rgba(255, 0, 0, 0.3);
+            z-index: 2;
+        }
+
+        .center-btn:hover {
+            background: rgba(255, 0, 0, 0.8);
+            transform: scale(1.05);
+        }
+
+        /* Raqamli dumaloq tugmalar */
+        .circle {
+            width: 45px;
+            height: 45px;
+            background: rgba(255, 255, 255, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            position: absolute;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 18px;
+            font-weight: 500;
+        }
+
+        /* Chap taraf (1, 2, 3) */
+        .left1 { top: 40px; left: 25px; }
+        .left2 { top: 150px; left: 25px; }
+        .left3 { top: 260px; left: 25px; }
+
+        /* O‘ng taraf (4, 5, 6) */
+        .right1 { top: 40px; right: 25px; }
+        .right2 { top: 150px; right: 25px; }
+        .right3 { top: 260px; right: 25px; }
+
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <!-- Markaziy tugma -->
+    <button class="center-btn" onclick="closePage()">OFF</button>
+
+    <!-- Chap tarafdagi tugmalar -->
+    <div class="circle left1">1</div>
+    <div class="circle left2">2</div>
+    <div class="circle left3">3</div>
+
+    <!-- O'ng tarafdagi tugmalar -->
+    <div class="circle right1">4</div>
+    <div class="circle right2">5</div>
+    <div class="circle right3">6</div>
+</div>
+
+<script>
+function closePage() {
+    // Brauzer oynasini yopishga urinish
+    window.open('', '_self');
+    window.close();
+}
+</script>
+
+</body>
+</html>
